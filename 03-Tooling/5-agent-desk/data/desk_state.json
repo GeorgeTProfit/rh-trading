@@ -1,13 +1,13 @@
 {
   "scout": {
-    "last_cycle_ts": 1796101463.0771532,
+    "last_cycle_ts": 1796168601.3231523,
     "signals_found": 0,
-    "cycle_ms": 376,
+    "cycle_ms": 167,
     "queue_depth": 0,
     "watched_wallets": 8
   },
   "desk": {
-    "cycle_ts": 1796101462.7002485,
+    "cycle_ts": 1796168601.1547256,
     "wallet_count": 8,
     "scout_signals": 0,
     "pipeline_run": 0,
@@ -16,6 +16,6 @@
     "exits_triggered": 0,
     "latency_ms": 0,
     "status": "idle",
-    "last_cycle_ts": 1796101463.0817547
+    "last_cycle_ts": 1796168601.328056
   }
 }
